@@ -1,0 +1,554 @@
+{
+  "categories": [
+    {
+      "id": "fraud-scams",
+      "name": "Fraud & Scams",
+      "description": "Convincing people to hand over money willingly, right up until they realize what happened.",
+      "methods": [
+        {
+          "id": "ponzi-scheme",
+          "name": "Ponzi scheme",
+          "wikipedia": "Ponzi_scheme",
+          "summary": "Paying early investors with money from newer ones until the inflow dries up."
+        },
+        {
+          "id": "pyramid-scheme",
+          "name": "Pyramid scheme",
+          "wikipedia": "Pyramid_scheme",
+          "summary": "Recruitment fees flow upward; the math guarantees most participants lose."
+        },
+        {
+          "id": "advance-fee-scam",
+          "name": "Advance-fee scam",
+          "wikipedia": "Advance-fee_scam",
+          "summary": "Promise a large payout later in exchange for a small fee now."
+        },
+        {
+          "id": "romance-scam",
+          "name": "Romance scam",
+          "wikipedia": "Romance_scam",
+          "summary": "Faking a relationship to extract money from the victim."
+        },
+        {
+          "id": "insurance-fraud",
+          "name": "Insurance fraud",
+          "wikipedia": "Insurance_fraud",
+          "summary": "Staged accidents, exaggerated claims, and conveniently timed fires."
+        },
+        {
+          "id": "charity-fraud",
+          "name": "Charity fraud",
+          "wikipedia": "Charity_fraud",
+          "summary": "Collecting donations for a cause that never sees the money."
+        },
+        {
+          "id": "lottery-fraud",
+          "name": "Lottery fraud",
+          "wikipedia": "Lottery_fraud",
+          "summary": "Rigging, or pretending to run, a lottery."
+        },
+        {
+          "id": "confidence-trick",
+          "name": "Confidence trick",
+          "wikipedia": "Scam",
+          "summary": "The classic con: gain trust first, then exploit it."
+        },
+        {
+          "id": "impostor",
+          "name": "Impostor",
+          "wikipedia": "List_of_impostors",
+          "summary": "Posing as someone you're not, from fake heirs to fake doctors."
+        },
+        {
+          "id": "mortgage-fraud",
+          "name": "Mortgage fraud",
+          "wikipedia": "Mortgage_fraud",
+          "summary": "Lying on loan paperwork to obtain or inflate a mortgage."
+        },
+        {
+          "id": "identity-theft",
+          "name": "Identity theft",
+          "wikipedia": "Identity_theft",
+          "summary": "Using someone else's personal information to borrow or spend in their name."
+        },
+        {
+          "id": "check-fraud",
+          "name": "Cheque fraud",
+          "wikipedia": "Cheque_fraud",
+          "summary": "Forged, altered, or bounced checks."
+        }
+      ]
+    },
+    {
+      "id": "white-collar",
+      "name": "White-Collar & Market Crime",
+      "description": "Suits, spreadsheets, and the SEC eventually asking questions.",
+      "methods": [
+        {
+          "id": "insider-trading",
+          "name": "Insider trading",
+          "wikipedia": "Insider_trading",
+          "summary": "Trading on material information the public doesn't have yet."
+        },
+        {
+          "id": "pump-and-dump",
+          "name": "Pump and dump",
+          "wikipedia": "Pump_and_dump",
+          "summary": "Hype a cheap stock, sell into the rally, leave others holding the bag."
+        },
+        {
+          "id": "securities-fraud",
+          "name": "Securities fraud",
+          "wikipedia": "Securities_fraud",
+          "summary": "Misleading investors about what they're actually buying."
+        },
+        {
+          "id": "accounting-fraud",
+          "name": "Accounting scandals",
+          "wikipedia": "Accounting_scandal",
+          "summary": "Cooking the books to make a company look healthier than it is."
+        },
+        {
+          "id": "embezzlement",
+          "name": "Embezzlement",
+          "wikipedia": "Embezzlement",
+          "summary": "Quietly moving money you were trusted to manage into your own pocket."
+        },
+        {
+          "id": "spoofing",
+          "name": "Spoofing (finance)",
+          "wikipedia": "Spoofing_(finance)",
+          "summary": "Placing fake orders to move prices, then cancelling them."
+        },
+        {
+          "id": "front-running",
+          "name": "Front running",
+          "wikipedia": "Front_running",
+          "summary": "Trading ahead of a client's order you know is coming."
+        },
+        {
+          "id": "price-fixing",
+          "name": "Price fixing",
+          "wikipedia": "Price_fixing",
+          "summary": "Competitors secretly agreeing on what everyone will charge."
+        },
+        {
+          "id": "bid-rigging",
+          "name": "Bid rigging",
+          "wikipedia": "Bid_rigging",
+          "summary": "Coordinating 'competitive' bids so a chosen winner gets the contract."
+        },
+        {
+          "id": "tax-evasion",
+          "name": "Tax evasion",
+          "wikipedia": "Tax_evasion",
+          "summary": "Not paying what you owe, as opposed to legally avoiding it."
+        }
+      ]
+    },
+    {
+      "id": "money-laundering-corruption",
+      "name": "Laundering & Corruption",
+      "description": "Making dirty money look clean, and paying the right people to look away.",
+      "methods": [
+        {
+          "id": "money-laundering",
+          "name": "Money laundering",
+          "wikipedia": "Money_laundering",
+          "summary": "Disguising where illicit money came from so it can be spent openly."
+        },
+        {
+          "id": "bribery",
+          "name": "Bribery",
+          "wikipedia": "Bribery",
+          "summary": "Paying an official to bend the rules in your favor."
+        },
+        {
+          "id": "kickback",
+          "name": "Kickback",
+          "wikipedia": "Kickback_(finance)",
+          "summary": "A cut of the deal, paid back to the person who steered it your way."
+        },
+        {
+          "id": "kleptocracy",
+          "name": "Kleptocracy",
+          "wikipedia": "Kleptocracy",
+          "summary": "When the people running the state are the ones robbing it."
+        },
+        {
+          "id": "shell-company",
+          "name": "Shell corporation",
+          "wikipedia": "Shell_corporation",
+          "summary": "Companies with no real business, useful for hiding who owns what."
+        },
+        {
+          "id": "hawala",
+          "name": "Hawala",
+          "wikipedia": "Hawala",
+          "summary": "An informal value-transfer network; legal in places, abused in others."
+        }
+      ]
+    },
+    {
+      "id": "counterfeiting",
+      "name": "Counterfeiting & Forgery",
+      "description": "Why earn money when you can print it? Or the painting. Or the handbag.",
+      "methods": [
+        {
+          "id": "counterfeit-money",
+          "name": "Counterfeit money",
+          "wikipedia": "Counterfeit_money",
+          "summary": "Printing your own currency, and hoping no one holds it up to the light."
+        },
+        {
+          "id": "art-forgery",
+          "name": "Art forgery",
+          "wikipedia": "Art_forgery",
+          "summary": "Painting a lost masterpiece, then selling it as the real thing."
+        },
+        {
+          "id": "counterfeit-goods",
+          "name": "Counterfeit consumer goods",
+          "wikipedia": "Counterfeit_consumer_good",
+          "summary": "Knockoff luxury goods, electronics, and car parts."
+        },
+        {
+          "id": "counterfeit-medications",
+          "name": "Counterfeit medications",
+          "wikipedia": "Counterfeit_medication",
+          "summary": "Fake drugs with the wrong dose, or none at all."
+        },
+        {
+          "id": "forgery",
+          "name": "Forgery",
+          "wikipedia": "Forgery",
+          "summary": "Faking documents, signatures, and seals."
+        },
+        {
+          "id": "wine-fraud",
+          "name": "Wine fraud",
+          "wikipedia": "Wine_fraud",
+          "summary": "Relabeling cheap bottles as rare vintages."
+        }
+      ]
+    },
+    {
+      "id": "theft-heists",
+      "name": "Theft & Heists",
+      "description": "The direct approach: take it.",
+      "methods": [
+        {
+          "id": "bank-robbery",
+          "name": "Bank robbery",
+          "wikipedia": "Bank_robbery",
+          "summary": "Going where the money is."
+        },
+        {
+          "id": "train-robbery",
+          "name": "Train robbery",
+          "wikipedia": "Train_robbery",
+          "summary": "Stopping a train to rob the mail car or the passengers."
+        },
+        {
+          "id": "art-theft",
+          "name": "Art theft",
+          "wikipedia": "Art_theft",
+          "summary": "Stealing famous art that is nearly impossible to sell."
+        },
+        {
+          "id": "jewel-heist",
+          "name": "Antwerp diamond heist",
+          "wikipedia": "Antwerp_diamond_heist",
+          "summary": "The 'heist of the century' that came undone over a discarded sandwich."
+        },
+        {
+          "id": "burglary",
+          "name": "Burglary",
+          "wikipedia": "Burglary",
+          "summary": "Breaking in to steal."
+        },
+        {
+          "id": "motor-vehicle-theft",
+          "name": "Motor vehicle theft",
+          "wikipedia": "Motor_vehicle_theft",
+          "summary": "Stealing cars to resell, strip, or ship overseas."
+        },
+        {
+          "id": "shoplifting",
+          "name": "Shoplifting",
+          "wikipedia": "Shoplifting",
+          "summary": "Walking out without paying, sometimes at industrial scale."
+        },
+        {
+          "id": "pickpocketing",
+          "name": "Pickpocketing",
+          "wikipedia": "Pickpocketing",
+          "summary": "Sleight of hand in a crowd."
+        },
+        {
+          "id": "piracy",
+          "name": "Piracy",
+          "wikipedia": "Piracy",
+          "summary": "Robbery at sea, still very much a thing."
+        }
+      ]
+    },
+    {
+      "id": "smuggling-trafficking",
+      "name": "Smuggling & Black Markets",
+      "description": "Moving banned or taxed goods across borders and selling them off the books.",
+      "methods": [
+        {
+          "id": "smuggling",
+          "name": "Smuggling",
+          "wikipedia": "Smuggling",
+          "summary": "Moving goods across a border without the authorities' blessing."
+        },
+        {
+          "id": "illegal-drug-trade",
+          "name": "Illegal drug trade",
+          "wikipedia": "Illegal_drug_trade",
+          "summary": "Cultivating, making, moving, and selling prohibited drugs."
+        },
+        {
+          "id": "rum-running",
+          "name": "Rum-running",
+          "wikipedia": "Rum-running",
+          "summary": "Bootlegging alcohol where it's banned."
+        },
+        {
+          "id": "arms-trafficking",
+          "name": "Arms trafficking",
+          "wikipedia": "Arms_trafficking",
+          "summary": "Selling weapons to people who aren't supposed to have them."
+        },
+        {
+          "id": "wildlife-trade",
+          "name": "Wildlife smuggling",
+          "wikipedia": "Wildlife_smuggling",
+          "summary": "Ivory, rhino horn, pangolins, and exotic pets."
+        },
+        {
+          "id": "antiquities-trafficking",
+          "name": "Antiquities trafficking",
+          "wikipedia": "Antiquities_trade",
+          "summary": "Looting archaeological sites and selling artifacts with fake provenance."
+        },
+        {
+          "id": "blood-diamonds",
+          "name": "Blood diamond",
+          "wikipedia": "Blood_diamond",
+          "summary": "Gems mined in war zones to finance conflict."
+        },
+        {
+          "id": "cigarette-smuggling",
+          "name": "Cigarette smuggling",
+          "wikipedia": "Illicit_cigarette_trade",
+          "summary": "Pocketing the difference in tobacco taxes between jurisdictions."
+        },
+        {
+          "id": "darknet-market",
+          "name": "Darknet market",
+          "wikipedia": "Darknet_market",
+          "summary": "Online black markets reachable only through anonymity networks."
+        },
+        {
+          "id": "human-trafficking",
+          "name": "Human trafficking",
+          "wikipedia": "Human_trafficking",
+          "summary": "Exploiting people for forced labor or sexual exploitation. One of the most serious crimes there is."
+        }
+      ]
+    },
+    {
+      "id": "cybercrime",
+      "name": "Cybercrime",
+      "description": "The same old crimes, now with Wi-Fi.",
+      "methods": [
+        {
+          "id": "ransomware",
+          "name": "Ransomware",
+          "wikipedia": "Ransomware",
+          "summary": "Encrypting a victim's files and selling them the key."
+        },
+        {
+          "id": "phishing",
+          "name": "Phishing",
+          "wikipedia": "Phishing",
+          "summary": "Tricking people into handing over passwords and payment details."
+        },
+        {
+          "id": "tech-support-scam",
+          "name": "Tech support scam",
+          "wikipedia": "Technical_support_scam",
+          "summary": "Fake 'your computer is infected' calls that end in remote access and a bill."
+        },
+        {
+          "id": "carding",
+          "name": "Carding",
+          "wikipedia": "Carding_(fraud)",
+          "summary": "Trafficking in and cashing out stolen credit card data."
+        },
+        {
+          "id": "sim-swap",
+          "name": "SIM swap attack",
+          "wikipedia": "SIM_swap_attack",
+          "summary": "Hijacking a phone number to take over accounts tied to it."
+        },
+        {
+          "id": "cryptojacking",
+          "name": "Cryptojacking",
+          "wikipedia": "Cryptojacking",
+          "summary": "Secretly using other people's computers to mine cryptocurrency."
+        },
+        {
+          "id": "click-fraud",
+          "name": "Click fraud",
+          "wikipedia": "Click_fraud",
+          "summary": "Bots clicking ads to drain advertiser budgets."
+        },
+        {
+          "id": "exit-scam",
+          "name": "Exit scam",
+          "wikipedia": "Exit_scam",
+          "summary": "Building trust, collecting deposits, then vanishing."
+        },
+        {
+          "id": "cryptocurrency-theft",
+          "name": "Cryptocurrency theft",
+          "wikipedia": "Cryptocurrency_and_crime",
+          "summary": "Exchange hacks, rug pulls, and stolen wallets."
+        }
+      ]
+    },
+    {
+      "id": "organized-crime",
+      "name": "Rackets & Organized Crime",
+      "description": "Steady, recurring revenue, enforced by intimidation.",
+      "methods": [
+        {
+          "id": "extortion",
+          "name": "Extortion",
+          "wikipedia": "Extortion",
+          "summary": "Getting money by threatening harm."
+        },
+        {
+          "id": "protection-racket",
+          "name": "Protection racket",
+          "wikipedia": "Protection_racket",
+          "summary": "Charging businesses for protection from yourself."
+        },
+        {
+          "id": "racketeering",
+          "name": "Racketeering",
+          "wikipedia": "Racketeering",
+          "summary": "Running an ongoing criminal enterprise, and the law built to prosecute it."
+        },
+        {
+          "id": "blackmail",
+          "name": "Blackmail",
+          "wikipedia": "Blackmail",
+          "summary": "Pay up, or the secret gets out."
+        },
+        {
+          "id": "loan-shark",
+          "name": "Loan shark",
+          "wikipedia": "Loan_shark",
+          "summary": "Illegal lending at extortionate interest, collected by force."
+        },
+        {
+          "id": "kidnapping-ransom",
+          "name": "Kidnapping for ransom",
+          "wikipedia": "Kidnapping",
+          "summary": "Holding a person hostage for payment."
+        },
+        {
+          "id": "illegal-gambling",
+          "name": "Numbers game",
+          "wikipedia": "Numbers_game",
+          "summary": "An illegal neighborhood lottery, long a mob staple."
+        },
+        {
+          "id": "match-fixing",
+          "name": "Match fixing",
+          "wikipedia": "Match_fixing",
+          "summary": "Rigging the outcome of a game and betting on it."
+        }
+      ]
+    },
+    {
+      "id": "environmental",
+      "name": "Environmental Crime",
+      "description": "Taking what belongs to everyone, or dumping costs on them.",
+      "methods": [
+        {
+          "id": "illegal-logging",
+          "name": "Illegal logging",
+          "wikipedia": "Illegal_logging",
+          "summary": "Cutting and selling protected or stolen timber."
+        },
+        {
+          "id": "poaching",
+          "name": "Poaching",
+          "wikipedia": "Poaching",
+          "summary": "Hunting or fishing protected animals for profit."
+        },
+        {
+          "id": "illegal-fishing",
+          "name": "Illegal, unreported and unregulated fishing",
+          "wikipedia": "Illegal,_unreported_and_unregulated_fishing",
+          "summary": "Fishing beyond quotas, out of season, or in protected waters."
+        },
+        {
+          "id": "illegal-mining",
+          "name": "Illegal mining",
+          "wikipedia": "Illegal_mining",
+          "summary": "Extracting minerals without permits, often with toxic results."
+        },
+        {
+          "id": "illegal-dumping",
+          "name": "Illegal dumping",
+          "wikipedia": "Illegal_dumping",
+          "summary": "Getting paid to dispose of waste, then not disposing of it properly."
+        },
+        {
+          "id": "emissions-fraud",
+          "name": "Diesel emissions scandal",
+          "wikipedia": "Volkswagen_emissions_scandal",
+          "summary": "Software that cheated emissions tests while cars polluted on the road."
+        }
+      ]
+    },
+    {
+      "id": "intellectual-property",
+      "name": "Piracy & IP Theft",
+      "description": "Profiting from ideas that belong to someone else.",
+      "methods": [
+        {
+          "id": "copyright-infringement",
+          "name": "Copyright infringement",
+          "wikipedia": "Copyright_infringement",
+          "summary": "Selling or distributing copies of protected work."
+        },
+        {
+          "id": "industrial-espionage",
+          "name": "Industrial espionage",
+          "wikipedia": "Industrial_espionage",
+          "summary": "Stealing trade secrets from competitors."
+        },
+        {
+          "id": "bootleg-recording",
+          "name": "Bootleg recording",
+          "wikipedia": "Bootleg_recording",
+          "summary": "Unauthorized recordings of live shows, pressed and sold."
+        },
+        {
+          "id": "cable-piracy",
+          "name": "Cable television piracy",
+          "wikipedia": "Cable_television_piracy",
+          "summary": "Selling illicit access to paid TV."
+        }
+      ]
+    }
+  ]
+}

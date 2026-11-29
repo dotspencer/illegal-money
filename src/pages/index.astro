@@ -1,4 +1,7 @@
 ---
+import data from '../data/methods.json';
+
+const wiki = (slug: string) => `https://en.wikipedia.org/wiki/${slug}`;
 ---
 
 <html lang="en">
@@ -7,10 +10,26 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Illegal Money</title>
+		<meta name="description" content="Illegal ways to make money (and get caught)" />
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<h1>Illegal Money</h1>
+		<p>Illegal ways to make money (and get caught)</p>
+
+		{
+			data.categories.map((c) => (
+				<section>
+					<h2>{c.name}</h2>
+					<ul>
+						{c.methods.map((m) => (
+							<li>
+								<a href={wiki(m.wikipedia)}>{m.name}</a>: {m.summary}
+							</li>
+						))}
+					</ul>
+				</section>
+			))
+		}
 	</body>
 </html>
